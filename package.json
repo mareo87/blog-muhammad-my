@@ -22,10 +22,9 @@
     "@netlify/plugin-nextjs": "latest",
     "@tailwindcss/typography": "0.5.19",
     "classnames": "2.5.1",
-    "cypress": "^15.7.1",
     "gray-matter": "4.0.3",
-    "next": "15.1.0",
-    "next-mdx-remote": "5.0.0",
+    "next": "15.5.29",
+    "next-mdx-remote": "6.0.0",
     "next-remote-watch": "latest",
     "react": "19.0.0",
     "react-dom": "19.0.0",
@@ -36,13 +35,15 @@
   "devDependencies": {
     "@tailwindcss/postcss": "4.1.17",
     "autoprefixer": "^10.4.0",
+    "cypress": "15.21.2",
     "eslint": "latest",
     "eslint-config-next": "latest",
     "eslint-config-prettier": "^10.1.8",
-    "postcss": "^8.4.4",
+    "postcss": "^8.5.23",
     "tailwindcss": "^4.1.17"
   },
   "overrides": {
-    "qs": "^6.14.1"
+    "postcss": "$postcss",
+    "postcss-selector-parser": "^6.1.5"
   }
 }
