@@ -60,7 +60,7 @@ export default function PostPage({
         <div className="grid md:grid-cols-2 lg:-mx-24 mt-12">
           {prevPost && (
             <Link
-              href={`/posts/${prevPost.slug}`}
+              href={`/posts/${encodeURIComponent(prevPost.slug)}`}
               className="py-8 px-10 text-center md:text-right first:rounded-t-2xl md:first:rounded-tr-none md:first:rounded-l-2xl last:rounded-r-2xl first last:rounded-b-2xl backdrop-blur-xl bg-white/5 dark:bg-white/5 hover:bg-white/10 dark:hover:bg-white/10 transition-all duration-300 border border-white/10 hover:border-white/20 last:border-t md:border-r-0 md:last:border-r md:last:rounded-r-none flex flex-col group hover:shadow-2xl hover:shadow-primary/20"
             >
               <p className="uppercase text-gray-500 mb-4 dark:text-white dark:opacity-60">
@@ -74,7 +74,7 @@ export default function PostPage({
           )}
           {nextPost && (
             <Link
-              href={`/posts/${nextPost.slug}`}
+              href={`/posts/${encodeURIComponent(nextPost.slug)}`}
               className="py-8 px-10 text-center md:text-left md:first:rounded-t-2xl last:rounded-b-2xl first:rounded-l-2xl md:last:rounded-bl-none md:last:rounded-r-2xl backdrop-blur-xl bg-white/5 dark:bg-white/5 hover:bg-white/10 dark:hover:bg-white/10 transition-all duration-300 border border-white/10 hover:border-white/20 border-t-0 first:border-t first:rounded-t-2xl md:border-t border-b-0 last:border-b flex flex-col group hover:shadow-2xl hover:shadow-primary/20"
             >
               <p className="uppercase text-gray-500 mb-4 dark:text-white dark:opacity-60">
