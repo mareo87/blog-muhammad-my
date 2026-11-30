@@ -40,7 +40,11 @@ export const getPosts = () => {
 };
 
 export const getPostBySlug = async (slug) => {
-  const postFilePath = path.join(POSTS_PATH, `${slug}.mdx`);
+  const safeSlug = path.basename(String(slug));
+  const postFilePath = path.resolve(POSTS_PATH, `${safeSlug}.mdx`);
+  if (!postFilePath.startsWith(POSTS_PATH + path.sep)) {
+    throw new Error('Invalid post slug');
+  }
   const source = fs.readFileSync(postFilePath);
 
   const { content, data } = matter(source);
